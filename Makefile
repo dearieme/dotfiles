@@ -29,6 +29,7 @@ install:
 	install -m 644 ghci ${PREFIX}/.ghci
 	install -m 644 gitconfig ${PREFIX}/.gitconfig
 	install -m 644 gitignore ${PREFIX}/.gitignore
+	install -m 644 markdownlint-cli2.yaml ${PREFIX}/.markdownlint-cli2.yaml
 	install -m 644 tmux.conf ${PREFIX}/.tmux.conf
 	install -m 644 Pictures/runival_sky_cwt.jpg ${PICTURES_DIR}/runival_sky_cwt.jpg
 	install -m 644 gpg-agent.conf ${GPG_DIR}/gpg-agent.conf

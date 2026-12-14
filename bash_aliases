@@ -21,6 +21,7 @@ alias rm='rm -i'
 [ -x /usr/bin/tmux ]        && alias tmux='tmux -2'
 [ -x /usr/bin/niri ]        && alias niri='niri-session'
 [ -x /usr/bin/kitty ]       && alias s='kitten ssh'
+[ -x /usr/bin/nvim ]        && alias nv='NVIM_APPNAME=nvim-pack nvim'
 
 if [ -x /usr/bin/git ]; then
   alias gim='vim -O2 `git status -uall --short | awk '"'"'{print $2}'"'"'`'
